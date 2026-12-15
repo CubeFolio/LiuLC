@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T17:24:51.318Z",
+  "checkedAt": "2026-12-15T17:29:00.628Z",
   "profile": {
     "name": "刘洛辰",
     "englishName": "LiuLC",
@@ -2295,7 +2295,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "bootstrap-full",
+    "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
         "id": "194",
