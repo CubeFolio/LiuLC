@@ -1,0 +1,15 @@
+{
+  "slug": "LiuLC",
+  "name": "刘洛辰",
+  "englishName": "LiuLC",
+  "wcaId": "2023LIUL05",
+  "ccsId": "8700000000000004367",
+  "ccaId": "27660",
+  "oneId": "7874",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
