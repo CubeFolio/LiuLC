@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:11:44.699Z",
+  "checkedAt": "2026-12-19T13:56:42.072Z",
   "profile": {
     "name": "刘洛辰",
     "englishName": "LiuLC",
@@ -2302,8 +2302,8 @@
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "131",
@@ -2440,7 +2440,7 @@
         }
       ]
     },
-    "message": "已归档 3 场共 19 条 CCA 记录（2 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 3 场共 19 条 CCA 记录（3 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
