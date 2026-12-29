@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-28T14:25:00.152Z",
+  "checkedAt": "2026-12-29T20:53:46.038Z",
   "profile": {
     "name": "刘洛辰",
     "englishName": "LiuLC",
@@ -1483,6 +1483,25 @@
       "official": "https://ss.sxmfxh.com/#/comp?id=1431"
     },
     {
+      "id": "ccs-8713900000000003882",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动（武汉站）-个人单项",
+      "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
+      "country": "CN",
+      "date": "2025-08-23",
+      "event": "pyram",
+      "eventName": "金字塔",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 726,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000216/results"
+    },
+    {
       "id": "ccs-8713000000000001089",
       "source": "CCS",
       "platform": "中国魔方运动数字平台",
@@ -2291,11 +2310,11 @@
         "endDate": "2025-08-24"
       }
     ],
-    "message": "已自动同步 1 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 2 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "194",
@@ -2600,5 +2619,10 @@
     ],
     "message": "已自动同步 8 场共 35 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
